@@ -1,0 +1,4 @@
+// @ts-nocheck
+PORT=5000
+DB_URL=mongodb;//localhost:27017/mydb
+JWT_SECRET=mysecretkey
